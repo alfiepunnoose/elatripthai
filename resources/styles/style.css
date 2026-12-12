@@ -61,18 +61,18 @@ a img {
 .clear{clear:both;}
 .nivo-controlNav{display:none;} /* slide show tracker */
 
-body{margin:0px; border:0px; padding:0px; background:#201818 url(resources/images/dark-bg.jpg); font: 13px/16px 'Lucida Sans','Lucida Grande','Lucida Sans Unicode',Geneva,Verdana,Sans-Serif; color:#E5E5E5;}
+body{margin:0px; border:0px; padding:0px; background:#201818 url(../images/dark-bg.jpg); font: 13px/16px 'Lucida Sans','Lucida Grande','Lucida Sans Unicode',Geneva,Verdana,Sans-Serif; color:#E5E5E5;}
  /*color: #E5E5E5;
  color:#2f0304;
     font-family: "Lucida Sans","Lucida Sans Unicode","Lucida Grande",sans-serif;*/
 
-#site-wrap{background:#2f0304 url(resources/images/bg-tiles4_2.jpg) top left repeat; width:1200px; min-height:800px; margin:0px auto;}
-#header-wrap{height:560px; background:url(resources/images/header-bg1200_2.jpg) top left no-repeat; padding-top:1px;}
+#site-wrap{background:#2f0304 url(../images/bg-tiles4_2.jpg) top left repeat; width:1200px; min-height:800px; margin:0px auto;}
+#header-wrap{height:560px; background:url(../images/header-bg1200_2.jpg) top left no-repeat; padding-top:1px;}
 	#header-top{height:80px; margin:20px 0px 0px 70px;}
-	#navMenuTop{height:33px; margin:20px auto 1px auto; width:1080px; background:url(resources/images/nav-bg.gif) top left repeat-x; z-index:2000; color:#000;}
+	#navMenuTop{height:33px; margin:20px auto 1px auto; width:1080px; background:url(../images/nav-bg.gif) top left repeat-x; z-index:2000; color:#000;}
 	#navMenuTop li{ list-style:none; float:left; height:33px; width:180px; line-height:33px; font-size:14px; text-align:center; font-weight:bold;}
 	#navMenuTop li a{display:block; text-decoration:none; font-weight:bold; height:33px; line-height:33px; color:#000;}
-	#navMenuTop li a:hover{ background:url(resources/images/nav-bg-mo2.gif) top left repeat-x;}
+	#navMenuTop li a:hover{ background:url(../images/nav-bg-mo2.gif) top left repeat-x;}
 	#header-slideshow{background:#f6f6f6; height:400px; width:1080px; margin:0px auto; padding:0px 0px; border:1px solid #FFF;  -moz-box-shadow: 0px 8px 20px #000;
   -webkit-box-shadow: 0px 8px 20px #000;
   box-shadow: 0px 8px 20px #000;}
@@ -90,11 +90,11 @@ body{margin:0px; border:0px; padding:0px; background:#201818 url(resources/image
 	#midsection h5{font-size:14px; line-height:1.5em; color:#ff8a00;}
 	#midsection h6{font-size:14px; line-height:1.5em; color:#ff8a00;}
  	 #sidebar{width:300px; float:left; margin:10px 10px; min-height:300px;}
-	 #sidebar h3{font-size:20px; line-height:1.8em; background:url(resources/images/ribbon-single.png) top left no-repeat; height:48px; padding:0px 20px 10px 30px; color:#000; text-align:center;}
-	 #menu-sidebar-packages-navigation{background:url(resources/images/side-menu-bg.png) top left no-repeat; padding:10px 0px 0px 5px; height:350px;}
+	 #sidebar h3{font-size:20px; line-height:1.8em; background:url(../images/ribbon-single.png) top left no-repeat; height:48px; padding:0px 20px 10px 30px; color:#000; text-align:center;}
+	 #menu-sidebar-packages-navigation{background:url(../images/side-menu-bg.png) top left no-repeat; padding:10px 0px 0px 5px; height:350px;}
 	 #menu-sidebar-packages-navigation a{color:#feba00; font-size:16px; text-decoration:none;}
 	 #menu-sidebar-packages-navigation a:hover{color:#ff8a00; text-decoration:underline;}
-	 #menu-sidebar-packages-navigation li{height:30px; line-height:30px; background:url(resources/images/bullet_2.png) top left no-repeat; padding-left:30px;}
+	 #menu-sidebar-packages-navigation li{height:30px; line-height:30px; background:url(../images/bullet_2.png) top left no-repeat; padding-left:30px;}
   	#mainContent{width:860px; margin:10px 10px;  float:left; min-height:300px;}
 		#mainContent p{margin:10px 0px 20px 0px;}
 		#mainContent img{ padding:5px; background:#FFF;}
@@ -118,7 +118,7 @@ body{margin:0px; border:0px; padding:0px; background:#201818 url(resources/image
 			#tourpackages-list li{margin:5px 0px;}
 			#tourpackages-list h2, h3{clear: none; width: 80%;}
 		
-	#footer-wrap{height:120px; background:url(resources/images/footer-bg120.jpg) top left repeat-x; font-size:11px; margin-top:20px; padding:0px 20px;}
+	#footer-wrap{height:120px; background:url(../images/sfooter-bg120.jpg) top left repeat-x; font-size:11px; margin-top:20px; padding:0px 20px;}
 		#menu-footer{margin:0px auto; width:740px; padding-top:12px;}
 		/*#menu-footer-navigation.ul{margin:0px auto;}*/
 		#menu-footer-navigation li{list-style:none; float:left; height:20px; width:120px; line-height:20px; text-align:center; font-weight:bold;}
