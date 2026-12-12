@@ -118,7 +118,7 @@ body{margin:0px; border:0px; padding:0px; background:#201818 url(../images/dark-
 			#tourpackages-list li{margin:5px 0px;}
 			#tourpackages-list h2, h3{clear: none; width: 80%;}
 		
-	#footer-wrap{height:120px; background:url(../images/sfooter-bg120.jpg) top left repeat-x; font-size:11px; margin-top:20px; padding:0px 20px;}
+	#footer-wrap{height:120px; background:url(../images/footer-bg120.jpg) top left repeat-x; font-size:11px; margin-top:20px; padding:0px 20px;}
 		#menu-footer{margin:0px auto; width:740px; padding-top:12px;}
 		/*#menu-footer-navigation.ul{margin:0px auto;}*/
 		#menu-footer-navigation li{list-style:none; float:left; height:20px; width:120px; line-height:20px; text-align:center; font-weight:bold;}
